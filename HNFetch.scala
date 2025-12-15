@@ -1,6 +1,3 @@
-//> using dep "com.softwaremill.sttp.client4::core::4.0.13"
-//> using dep "com.lihaoyi::upickle::3.3.1"
-
 import sttp.client4.quick._
 import sttp.client4.Response
 import upickle.default._
